@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "sApc0LbeP8UXQc6/9+3pmtNeXGU83udxQywJy04hoQ++wyXNWVfay6Av/ZDaMbL0LKJjdPP6odm5WrubuzaYVQ==",
+  "success": true,
+  "projectFilePath": "/Users/crystalhansen/code/MicroPayroll/MicroPayroll.csproj",
+  "expectedPackageFiles": [
+    "/Users/crystalhansen/.nuget/packages/microsoft.aspnetcore.openapi/8.0.0/microsoft.aspnetcore.openapi.8.0.0.nupkg.sha512",
+    "/Users/crystalhansen/.nuget/packages/microsoft.extensions.apidescription.server/6.0.5/microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "/Users/crystalhansen/.nuget/packages/microsoft.openapi/1.4.3/microsoft.openapi.1.4.3.nupkg.sha512",
+    "/Users/crystalhansen/.nuget/packages/swashbuckle.aspnetcore/6.4.0/swashbuckle.aspnetcore.6.4.0.nupkg.sha512",
+    "/Users/crystalhansen/.nuget/packages/swashbuckle.aspnetcore.swagger/6.4.0/swashbuckle.aspnetcore.swagger.6.4.0.nupkg.sha512",
+    "/Users/crystalhansen/.nuget/packages/swashbuckle.aspnetcore.swaggergen/6.4.0/swashbuckle.aspnetcore.swaggergen.6.4.0.nupkg.sha512",
+    "/Users/crystalhansen/.nuget/packages/swashbuckle.aspnetcore.swaggerui/6.4.0/swashbuckle.aspnetcore.swaggerui.6.4.0.nupkg.sha512"
+  ],
+  "logs": []
+}
